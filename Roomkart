@@ -1,0 +1,31 @@
+roomkart/
+├── app/
+│   ├── page.tsx
+│   ├── cart/
+│   ├── checkout/
+│   ├── success/
+│   ├── api/
+│   └── layout.tsx
+│
+├── components/
+│   ├── Navbar.tsx
+│   ├── ProductCard.tsx
+│   ├── CategoryCard.tsx
+│   ├── SearchBar.tsx
+│   ├── CartDrawer.tsx
+│   ├── QuantityButton.tsx
+│   └── Footer.tsx
+│
+├── data/
+│   └── products.ts
+│
+├── lib/
+│   └── cart.ts
+│
+├── public/
+│   ├── logo.png
+│   └── products/
+│
+├── styles/
+│
+└── package.json
